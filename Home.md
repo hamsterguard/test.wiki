@@ -1,13 +1,5 @@
 Welcome to the test wiki!
-{{Infobox television
-| show_name = The Flash
-| image = The Flash Intertitle.png
-| alt = 
-| genre = {{Plainlist|
-* [[Superhero fiction]]
-* [[Drama (genre) |Drama]]
-* [[Action (genre)|Action]]
-}}
+
 # test
 test to make inline: 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" text-align:center>
