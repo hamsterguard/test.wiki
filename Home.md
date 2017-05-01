@@ -1,8 +1,9 @@
 Welcome to the test wiki!
 
-#1
-mojombo#1
-mojombo/github-flavored-markdown#1
+As Kanye West said:
+
+> We're living the future so
+> the present is our past.
 - [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
 - [x] list syntax required (any unordered or ordered list supported)
 - [x] this is a complete item
