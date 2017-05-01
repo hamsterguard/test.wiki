@@ -1,15 +1,8 @@
 Welcome to the test wiki!
 
-As Kanye West said:
 
-> We're living the future so
-> the present is our past.
-- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
-- [x] list syntax required (any unordered or ordered list supported)
-- [x] this is a complete item
-- [ ] this is an incomplete item
 # test
-test to make inline: 
+text to make inline: 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" align="right">
 
 ![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
@@ -25,3 +18,10 @@ Reference-style:
 
 [logo11]: https://github.com/hamsterguard/test/blob/master/Carton-v1-tint.png "Logo Title Text 2"
 
+As Kanye West said:
+> We're living the future so
+> the present is our past.
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
+- [x] list syntax required (any unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item
