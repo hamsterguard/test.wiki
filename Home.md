@@ -1,5 +1,8 @@
 Welcome to the test wiki!
-
+- [x] @mentions, #refs, [links](), **formatting**, and <del>tags</del> supported
+- [x] list syntax required (any unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item
 # test
 test to make inline: 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" ALIGN=”right” >
