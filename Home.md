@@ -6,7 +6,7 @@ Welcome to the test wiki!
 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" align="right">
 </h1>
-![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
+
 
 ### Inline-style: 
 ![alt text2](https://github.com/hamsterguard/test/blob/master/test.gif)
