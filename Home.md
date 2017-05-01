@@ -17,6 +17,7 @@ This is some text in a div element! is some text in a div element! is some text 
 
 <div style="text-align:center;border:1px solid red">
 This is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element!
+
 </div>
 
 ### Inline-style: 
