@@ -5,7 +5,7 @@ Welcome to the test wiki!
 
 
 Inline-style: 
-![alt text](https://github.com/hamsterguard/test/blob/master/blog-1.png "Logo Title Text 1" | width=100 )
+![alt text](https://github.com/hamsterguard/test/blob/master/blog-1.png  | width=100 )
 
 Reference-style: 
 ![alt text][logo11]
