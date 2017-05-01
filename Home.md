@@ -10,7 +10,7 @@ As Kanye West said:
 - [ ] this is an incomplete item
 # test
 test to make inline: 
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" ALIGN=”right” >
+<img align="right" src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" >
 
 ![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
 
