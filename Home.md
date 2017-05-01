@@ -1,8 +1,10 @@
 Welcome to the test wiki!
 
+***
+
 # test
 
-Inline-style: 
+### ### Inline-style: 
 ![alt text](https://github.com/hamsterguard/test/blob/master/blog-1.png)
 
 Inline-style: 
@@ -12,3 +14,7 @@ Reference-style:
 ![alt text][logo11]
 
 [logo11]: https://github.com/hamsterguard/test/blob/master/Carton-v1-tint.png "Logo Title Text 2"
+
+***
+
+***
