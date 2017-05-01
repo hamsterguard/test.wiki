@@ -8,7 +8,7 @@ Welcome to the test wiki!
 </h1>
 
 <div style="text-align:center;border:1px solid red">
-This is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element!  <br>                                                                       
+This is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element!  <br>     <br><br><br><br>                                                                  
 </div>
 
 
