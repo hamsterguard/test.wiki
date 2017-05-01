@@ -1,7 +1,7 @@
 Welcome to the test wiki!
 
 # test
-Inline-style: 
+test to make inline: 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100">
 
 ![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
