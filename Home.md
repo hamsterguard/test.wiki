@@ -6,8 +6,9 @@ Welcome to the test wiki!
 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" align="right">
 </h1>
-
-
+<div style="text-align:center;border:1px solid red">
+This is some text in a div element!
+</div>
 ### Inline-style: 
 ![alt text2](https://github.com/hamsterguard/test/blob/master/test.gif)
 
