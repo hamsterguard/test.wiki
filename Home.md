@@ -4,6 +4,8 @@ Welcome to the test wiki!
 
 # test
 
+![alt text](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
+
 ### ### Inline-style: 
 ![alt text](https://github.com/hamsterguard/test/blob/master/test.gif)
 
