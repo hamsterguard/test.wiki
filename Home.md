@@ -2,7 +2,8 @@ Welcome to the test wiki!
 
 # test
 
-
+Inline-style: 
+![alt text](https://github.com/hamsterguard/test/blob/master/blog-1.png "Logo Title Text 1" )
 
 Inline-style: 
 ![alt text](https://github.com/hamsterguard/test/blob/master/blog-1.png "Logo Title Text 1" )
