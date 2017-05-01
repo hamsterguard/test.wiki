@@ -3,6 +3,7 @@ Welcome to the test wiki!
 ***
 
 # test
+<img src="https://github.com/favicon.ico" width="48">
 
 ![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
 ![alt text](image/untitled23.gif?raw=true)
