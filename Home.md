@@ -2,7 +2,7 @@ Welcome to the test wiki!
 
 
 # test
-text to make inline: 
+text to make inline to make inline to make inline to make inline to make inline to make inline to make inline to make inline to make inline to make inline: 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" align="right">
 
 ![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
