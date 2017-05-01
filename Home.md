@@ -2,7 +2,7 @@ Welcome to the test wiki!
 
 # test
 test to make inline: 
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" align="justify">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" text-align:center>
 
 ![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
 
