@@ -1,11 +1,10 @@
 Welcome to the test wiki!
 
 # test
+Inline-style: 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100">
 
 ![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
-
-![alt text](image/untitled23.gif?raw=true)
 
 ### Inline-style: 
 ![alt text2](https://github.com/hamsterguard/test/blob/master/test.gif)
