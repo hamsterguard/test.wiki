@@ -2,7 +2,7 @@ Welcome to the test wiki!
 
 
 # test
-<h1>Responsive Flexbox table with Fallback:
+<h1>Responsive Flexbox table with Fallbackfghfhhhhhhhhhhhhhhhhhhhhhhggg:
 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" align="right">
 </h1>
