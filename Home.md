@@ -2,6 +2,7 @@ Welcome to the test wiki!
 
 
 # test
+<h1>Responsive Flexbox table with Fallback</h1>
 <h1 text="text to make inline to make inline to make inline to make inline to make inline to make inline to make inline to make inline to make inline to make inline">: 
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100" align="right">
 
