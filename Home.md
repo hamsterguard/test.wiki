@@ -1,13 +1,13 @@
 Welcome to the test wiki!
 
-***
-
 # test
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="48">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="100">
 
 ![alt text1](https://github.com/hamsterguard/test/blob/master/untitled23.gif)
+
 ![alt text](image/untitled23.gif?raw=true)
-### ### Inline-style: 
+
+### Inline-style: 
 ![alt text2](https://github.com/hamsterguard/test/blob/master/test.gif)
 
 Inline-style: 
@@ -18,6 +18,3 @@ Reference-style:
 
 [logo11]: https://github.com/hamsterguard/test/blob/master/Carton-v1-tint.png "Logo Title Text 2"
 
-***
-
-***
