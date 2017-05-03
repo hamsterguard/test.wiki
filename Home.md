@@ -7,7 +7,7 @@ Welcome to the test wiki!
 
 And also text here
 
-<div style="text-align:center">
+<div style="text-align:center, height:300">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="300" align="right">
 This is some text                                                         
 </div>
