@@ -1,5 +1,5 @@
 Welcome to the test wiki!
-
+![alt text2](https://github.com/StormPizza/Door-Unlocker-Project/images-videos/good_copt2.gif)
 <img src="https://github.com/StormPizza/Door-Unlocker-Project/images-videos/good_copt2.gif" width="300" align="right">
 
 # test
