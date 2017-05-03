@@ -10,7 +10,7 @@ And also text here
 
 <div style="text-align:center" height = "500">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="300" align="right">
-This is some text <br><br><br><br> 
+This is some text <br><br><br><br> <br><br><br><br> <br><br><br><br> 
 </div>
 
 <div style="text-align:center;border:1px solid red">
