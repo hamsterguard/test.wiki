@@ -8,7 +8,7 @@ Welcome to the test wiki!
 And also text here
 
 
-<div style="text-align:center" height = "500">
+<div>
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="350" width="250" align="right">
 <br>
 	The Door unlocker is setup so that when a person taps an access card on the RFID reader, the mechanism will unlock the door and allow the person to enter.<br><br>
