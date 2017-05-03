@@ -1,5 +1,6 @@
 Welcome to the test wiki!
 
+<img src="https://github.com/StormPizza/Door-Unlocker-Project/images-videos/good_copt2.gif" width="300" align="right">
 
 # test
 <h1>Responsive Flexbox table with Fallbackfghfhhhhhhhhhhhhhhhhhhhhhhggg:
