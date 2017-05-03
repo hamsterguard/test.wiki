@@ -9,7 +9,7 @@ And also text here
 
 
 <div style="text-align:center" height = "500">
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="300" align="right">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="300" width="300" align="right">
 This is some text <br><br><br><br> <br><br><br><br> <br><br><br><br> 
 </div>
 
