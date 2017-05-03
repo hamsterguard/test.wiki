@@ -11,7 +11,7 @@ And also text here
 <div style="text-align:center" height = "500">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" height="300" width="200" align="right">
 	The Door unlocker is setup so that when a person taps an access card on the RFID reader, the mechanism will unlock the door and allow the person to enter.<br><br>
-	To prevent unauthorized personnel from entering, after leaving the door unlocked for 5 seconds, the mechanism will once again trigger, lock the door, and light up the blue LED to indicate that the RFID reader is ready to detect access cards. <br><br><br> <br><br>
+	To prevent unauthorized personnel from entering, after leaving the door unlocked for 5 seconds, the mechanism will once again trigger, lock the door, and light up the blue LED to indicate that the RFID reader is ready to detect access cards. <br><br><br> <br><br><br>
 </div>
 
 <div style="text-align:center;border:1px solid red">
