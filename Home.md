@@ -1,14 +1,14 @@
 Welcome to the test wiki!
 
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="300" align="right">
 
 # test
 <h1>Responsive Flexbox table with Fallbackfghfhhhhhhhhhhhhhhhhhhhhhhggg:
 
-<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="300" align="right">
+
 </h1>
 
 <div style="text-align:center;border:1px solid red">
+<img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="300" align="right">
 <br>
 This is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element! is some text in a div element!  <br>     <br><br><br><br>                                                                  
 </div>
