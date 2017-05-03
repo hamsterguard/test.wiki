@@ -3,9 +3,9 @@ Welcome to the test wiki!
 
 # test
 <h1>Responsive Flexbox table with Fallbackfghfhhhhhhhhhhhhhhhhhhhhhhggg:
-
-
 </h1>
+
+And also text here
 
 <div style="text-align:center;border:1px solid red">
 <img src="https://github.com/hamsterguard/test/blob/master/untitled23.gif" width="300" align="right">
